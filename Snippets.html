@@ -80,6 +80,178 @@
 
     <div class="boxed"><br>
       <img src="Early_bird_stereograph_cropped.jpg" /><br><br> 
+    </div><br><br><br><br><br>
+
+    <div class="boxed"><br><br>
+
+      <a href="https://mindyourdecisions.com/blog/2008/06/10/how-game-theory-solved-a-religious-mystery/">
+        <img src="https://mindyourdecisions.com/blog/wp-content/uploads/2019/10/blog-new-248.gif" />
+      </a><br><br>  
+      
+      <h1>The Contested Garment &amp; Talmud Rules</h1>
+
+  <!-- SECTION 1: TWO-CLAIMANT CONTESTED GARMENT RULE -->
+  <h2>1. Two-Claimant Contested Garment (CG) Rule</h2>
+  <p>
+    For an estate 
+    <math xmlns="http://w3.org"><mi>E</mi></math> 
+    and two claims 
+    <math xmlns="http://w3.org">
+      <msub><mi>c</mi><mn>1</mn></msub><mo>,</mo><msub><mi>c</mi><mn>2</mn></msub>
+    </math>, 
+    each claim is first truncated at the estate size:
+  </p>
+
+  <div class="formula-card">
+    <math xmlns="http://w3.org" display="block">
+      <msubsup><mi>c</mi><mi>i</mi><mo>&#x2032;</mo></msubsup>
+      <mo>&#x2254;</mo>
+      <mo>min</mo>
+      <mrow>
+        <mo>(</mo>
+        <msub><mi>c</mi><mi>i</mi></msub>
+        <mo>,</mo>
+        <mi>E</mi>
+        <mo>)</mo>
+      </mrow>
+    </math>
+  </div>
+
+  <p>
+    Each claimant receives the portion conceded by the other, plus half of the contested remainder:
+  </p>
+
+  <div class="formula-card">
+    <math xmlns="http://w3.org" display="block">
+      <mi>CG</mi>
+      <mrow>
+        <mo>(</mo>
+        <msub><mi>c</mi><mn>1</mn></msub><mo>,</mo>
+        <msub><mi>c</mi><mn>2</mn></msub><mo>;</mo>
+        <mi>E</mi>
+        <mo>)</mo>
+      </mrow>
+      <mo>=</mo>
+      <mrow>
+        <mo>(</mo>
+        <mfrac>
+          <mrow>
+            <mi>E</mi><mo>+</mo>
+            <msubsup><mi>c</mi><mn>1</mn><mo>&#x2032;</mo></msubsup><mo>&#x2212;</mo>
+            <msubsup><mi>c</mi><mn>2</mn><mo>&#x2032;</mo></msubsup>
+          </mrow>
+          <mn>2</mn>
+        </mfrac>
+        <mo>,</mo>
+        <mspace width="0.5em"/>
+        <mfrac>
+          <mrow>
+            <mi>E</mi><mo>+</mo>
+            <msubsup><mi>c</mi><mn>2</mn><mo>&#x2032;</mo></msubsup><mo>&#x2212;</mo>
+            <msubsup><mi>c</mi><mn>1</mn><mo>&#x2032;</mo></msubsup>
+          </mrow>
+          <mn>2</mn>
+        </mfrac>
+        <mo>)</mo>
+      </mrow>
+    </math>
+  </div>
+
+  <!-- SECTION 2: GENERAL N-CLAIMANT TALMUD RULE -->
+  <h2>2. General <em>n</em>-Claimant Talmud Rule</h2>
+  <p>
+    Extended consistently to 
+    <math xmlns="http://w3.org"><mi>n</mi></math> 
+    claimants with total claims 
+    <math xmlns="http://w3.org">
+      <mi>C</mi><mo>=</mo>
+      <munder><mo>&#x2211;</mo><mrow><mi>i</mi><mo>&#x2208;</mo><mi>N</mi></mrow></munder>
+      <msub><mi>c</mi><mi>i</mi></msub>
+    </math>, 
+    the Talmud rule allocates:
+  </p>
+
+  <div class="formula-card">
+    <math xmlns="http://w3.org" display="block">
+      <msub><mi>T</mi><mi>i</mi></msub>
+      <mrow><mo>(</mo><mi>c</mi><mo>,</mo><mi>E</mi><mo>)</mo></mrow>
+      <mo>=</mo>
+      <mrow>
+        <mo>{</mo>
+        <mtable columnalign="left left" columnspacing="1.5em" rowspacing="0.8em">
+          <mtr>
+            <mtd>
+              <mo>min</mo>
+              <mrow>
+                <mo>{</mo>
+                <mfrac><msub><mi>c</mi><mi>i</mi></msub><mn>2</mn></mfrac>
+                <mo>,</mo>
+                <mi>&#x03BB;</mi>
+                <mo>}</mo>
+              </mrow>
+            </mtd>
+            <mtd>
+              <mtext>if&#x00A0;</mtext>
+              <mi>E</mi><mo>&#x2264;</mo>
+              <mfrac><mn>1</mn><mn>2</mn></mfrac><mi>C</mi>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mo>max</mo>
+              <mrow>
+                <mo>{</mo>
+                <mfrac><msub><mi>c</mi><mi>i</mi></msub><mn>2</mn></mfrac>
+                <mo>,</mo>
+                <msub><mi>c</mi><mi>i</mi></msub><mo>&#x2212;</mo><mi>&#x03BC;</mi>
+                <mo>}</mo>
+              </mrow>
+            </mtd>
+            <mtd>
+              <mtext>if&#x00A0;</mtext>
+              <mi>E</mi><mo>&gt;</mo>
+              <mfrac><mn>1</mn><mn>2</mn></mfrac><mi>C</mi>
+            </mtd>
+          </mtr>
+        </mtable>
+      </mrow>
+    </math>
+  </div>
+
+  <p>
+    Where parameters 
+    <math xmlns="http://w3.org"><mi>&#x03BB;</mi></math> 
+    and 
+    <math xmlns="http://w3.org"><mi>&#x03BC;</mi></math> 
+    are chosen so that the entire estate is distributed:
+  </p>
+
+  <div class="formula-card">
+    <math xmlns="http://w3.org" display="block">
+      <munder><mo>&#x2211;</mo><mrow><mi>i</mi><mo>&#x2208;</mo><mi>N</mi></mrow></munder>
+      <msub><mi>T</mi><mi>i</mi></msub>
+      <mrow><mo>(</mo><mi>c</mi><mo>,</mo><mi>E</mi><mo>)</mo></mrow>
+      <mo>=</mo>
+      <mi>E</mi>
+    </math>
+  </div><br><br><br><br><br>
+
+      an example in my own words:<br><br>
+      claims: 100 200 300 <br>
+
+      value of prize: 400 <br>
+
+      2. 50 50 50 <br>
+      3. 50 100 x <br> 
+      4. 50 100 150  (each got half claim, 100 left) <br>
+      5. 50 (if you give the remaining 100 to C, C's loss would be 300 - 250 = 50, but B's loss is already 100, so ... ) <br>
+      5. 50 (equal out the two losses, of the 100 left, lower it to 75 for C and give 25 to B, loss of 75 each) <br> 
+      5. 50 125 225 <br><br> 
+
+      Done. Total value of prize dispersed.<br><br><br><br> 
+
+
+      
     </div><br><br><br><br>
 
   
